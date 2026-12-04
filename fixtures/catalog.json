@@ -1,0 +1,13 @@
+{
+  "courses": [
+    {"id":"legacy","skills":["captioning"],"languages":["en","fr"],"retireOn":"2027-06-15"},
+    {"id":"studio","skills":["captioning"],"languages":["en"],"retireOn":null},
+    {"id":"basics","skills":["captioning"],"languages":["en"],"retireOn":"2027-07-01"},
+    {"id":"layout","skills":["layout"],"languages":["fr"],"retireOn":null},
+    {"id":"archive","skills":["captioning"],"languages":["en","fr"],"retireOn":"2027-01-01"}
+  ],
+  "tracks": [
+    {"id":"media-fr","required":[{"course":"legacy","skill":"captioning","language":"fr"}]},
+    {"id":"media-en","required":[{"course":"legacy","skill":"captioning","language":"en"},{"course":"studio","skill":"captioning","language":"en"}]}
+  ]
+}
